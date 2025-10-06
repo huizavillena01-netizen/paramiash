@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Mi Carta para Ti!</title>
+    <style>
+        body {
+            background-color: white; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px; 
+            box-sizing: border-box; 
+        }
+        .mensaje {
+            max-height: 90vh; /* Limita la altura del mensaje para no desbordar */
+            max-width: 600px;
+            width: 100%; 
+            padding: 30px;
+            border: 1px solid #000000; 
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding-left: 15px; 
+            padding-right: 15px; 
+            box-sizing: border-box; 
+            overflow-y: auto; /* IMPORTANTE: Permite desplazamiento dentro del cuadro */
+        }
+        h1 {
+            color: #4a148c; 
+            margin-bottom: 20px;
+            font-size: 26px; /* Ajuste para el titular */
+            text-align: center;
+        }
+        p {
+            font-size: 15px; /* Tamaño de fuente más pequeño para el modo celular */
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 15px; 
+            text-align: left; /* Alineación a la izquierda para mejor lectura de texto largo */
+        }
+        
+        /* Estilos para el botón de Volver */
+        #boton-volver {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #000000; 
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        #boton-volver:hover {
+            background-color: #eba7fc;
+        }
+
+        /* Ajustes para pantallas muy pequeñas (móviles) */
+        @media (max-width: 480px) {
+            .mensaje {
+                padding: 20px 10px;
+            }
+            h1 {
+                font-size: 22px; 
+            }
+            p {
+                font-size: 14px; /* Aún más pequeño si es necesario */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="mensaje">
+        <h1>Para mi Ash</h1>
+        <p>
+            Sé que últimamente no nos hemos visto tanto como quisiéramos, y entiendo que eso te haga dudar de mis sentimientos. Pero necesito que sepas algo con absoluta certeza, te amo profundamente, tanto como tú me amas, quizás incluso más de lo que las palabras pueden expresar.
+        </p>
+        <p>
+            La distancia y el tiempo que pasamos separados no disminuyen lo que siento por ti, al contrario, cada momento lejos de ti me hace valorar más lo que tenemos. Pienso en ti constantemente, en tu risa, en la forma en que me miras, en cómo me haces sentir completo. Cada noche antes de dormir eres mi último pensamiento, y cada mañana al despertar eres lo primero que viene a mi mente.
+        </p>
+        <p>
+            Sé que tal vez no siempre lo demuestro de la manera que mereces, y por eso te pido perdón. A veces la vida nos pone obstáculos y responsabilidades que nos alejan físicamente, pero mi corazón siempre está contigo, en cada segundo del día. No importa dónde esté o qué esté haciendo, siempre llevas una parte de mí contigo.
+        </p>
+        <p>
+            Quiero que sepas que estás en cada uno de mis planes futuros, en cada sueño que tengo. No hay nadie más en este mundo que pueda ocupar tu lugar. Eres mi persona, mi apoyo, mi razón para sonreír incluso en los días más difíciles. Eres la luz que ilumina mi camino cuando todo parece oscuro.
+        </p>
+        <p>
+            Entiendo tus miedos y tus dudas, de verdad que los entiendo. Pero te prometo que voy a esforzarme más para que sientas mi amor en cada gesto, en cada palabra, en cada momento que compartamos juntos. Quiero demostrarte con acciones, no solo con palabras, lo importante que eres en mi vida.
+        </p>
+        <p>
+            Por favor, no dudes nunca de mi amor. Estoy comprometido contigo y con lo nuestro. Haré todo lo que esté en mis manos para que sientas todos los días lo importante que eres para mí y lo mucho que significas en mi vida. Eres mi presente y mi futuro, y no quiero imaginar mi vida sin ti a mi lado.
+        </p>
+        <p>
+            Te amo con toda mi alma, hoy, mañana y siempre. Eres y serás siempre el amor de mi vida.
+        </p>
+        <p style="text-align: right; margin-top: 30px;">
+            Con todo mi corazón<br>EEHV
+        </p>
+
+        <button id="boton-volver">Volver al Inicio</button>
+    </div>
+
+    <script>
+        document.getElementById('boton-volver').addEventListener('click', function() {
+            // Regresa a la página de la animación
+            window.location.href = 'index.html'; 
+        });
+    </script>
+</body>
+</html>
